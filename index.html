@@ -33,7 +33,7 @@ h3{font-size:22px}
 .wrap{max-width:1240px;margin:0 auto}
 .lbl{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
 .mute{color:var(--mute)}
-.dark{background:var(--blk);color:#f2f0eb;--mute:#9a968f;--line:#2a2a2a;--card:#181818}
+.dark{color-scheme:dark;--ink:#f2f0eb;background:var(--blk);color:#f2f0eb;--mute:#9a968f;--line:#2a2a2a;--card:#181818}
 nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--blk) 92%,transparent);backdrop-filter:blur(8px);color:#f2f0eb}
 nav .wrap{display:flex;align-items:center;gap:18px;padding:0 max(5vw,18px);height:56px;overflow-x:auto;scrollbar-width:none}
 nav b{font-family:Anton,sans-serif;font-weight:400;font-size:20px;letter-spacing:.02em;flex:none;margin-right:auto}
@@ -153,6 +153,7 @@ textarea{min-height:110px;resize:vertical}
 #scrim{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:55}
 #scrim.on{display:block}
 .mini-btn{font:600 13px Inter,sans-serif;padding:6px 10px;margin-left:4px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;cursor:pointer}
+input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 /* footer */
 .end{position:relative;color:#fff;background:#111 url(img/sled.webp) center/cover;min-height:520px;display:flex;align-items:flex-end}
 .end::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.35))}
@@ -185,11 +186,11 @@ textarea{min-height:110px;resize:vertical}
 <section class="band dark" id="audience"><div class="wrap aud">
   <div>
     <div class="lbl">The audience</div>
-    <div class="huge big" style="margin-top:14px">~<span data-count="15">0</span> million</div>
-    <div class="lbl views">Views in the last 90 days (Aug–Oct)</div>
+    <div class="huge big" style="margin-top:14px">~<span data-count="20">0</span> million</div>
+    <div class="lbl views">Views across my content</div>
     <p class="lead">A highly concentrated Singapore audience — with reach far beyond the follower count.</p>
     <div class="mini">
-      <div><div class="big">~<span data-count="6000">0</span></div><small>Instagram followers</small></div>
+      <div><div class="big"><span data-count="6150">0</span>+</div><small>Instagram followers</small></div>
       <div><div class="big">56 : 44</div><small>Male : female</small></div>
       <div><div class="big"><span data-count="1900">0</span>+</div><small>TikTok followers</small></div>
     </div>
@@ -270,10 +271,10 @@ const ROLES=[['creator','Creator','Short-form storytelling and social content'],
 const GEO=[['Singapore',72.5],['United States',5.6],['Indonesia',3.2],['Malaysia',2.4],['Australia',0.9]];
 const AGE=[['18–24',12.4],['25–34',55.6],['35–44',20.7],['45–54',6.7]];
 const REELS=[
- ['dumpling','$4 dumpling video','373K+ views','Food & finds','Affordable eats, food discoveries and experiences.','https://www.instagram.com/reel/DbaF1_ip6-y/','Watch reel'],
- ['bali','Tracking my Bali trip','22K+ views','Money & adulting','Personal finance and adult decisions made relatable.','https://www.instagram.com/reel/DX3lc7Uu0TA/','Watch reel'],
  ['hyrox','HYROX race video','23.8M+ views','Fitness & lifestyle','Training, HYROX, health, experiences and everyday lifestyle.','https://www.instagram.com/reel/DWqg-Cijr3U/','Watch reel'],
- ['birthday','Birthday spending','17.8M+ views','Life with Duncan','Stories, observations, humour, personal growth and everyday Singapore life.','https://www.instagram.com/p/Dej8lgZCa0P/','Watch carousel']];
+ ['birthday','Birthday spending','17.8M+ views','Life with Duncan','Stories, observations, humour, personal growth and everyday Singapore life.','https://www.instagram.com/p/Dej8lgZCa0P/','Watch carousel'],
+ ['dumpling','$4 dumpling video','373K+ views','Food & finds','Affordable eats, food discoveries and experiences.','https://www.instagram.com/reel/DbaF1_ip6-y/','Watch reel'],
+ ['bali','Tracking my Bali trip','22K+ views','Money & adulting','Personal finance and adult decisions made relatable.','https://www.instagram.com/reel/DX3lc7Uu0TA/','Watch reel']];
 const LOGOS=['Uniqlo','New Balance','Adidas','OPPO'];
 /* logo: [file, tile colour, name] — files live in img/l-<file>.webp */
 const APPS=[
