@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duncan Lai · Media Kit</title>
+<meta name="description" content="Duncan Lai — Singapore creator, host and personality across food, finance, fitness and everyday life. Audience, content, brands and partnership rates.">
+<meta property="og:title" content="Duncan Lai · Media Kit 2026">
+<meta property="og:description" content="Creator · Host · Personality. Food, finance, fitness and everyday Singapore life. See the numbers and build a partnership package.">
+<meta property="og:image" content="/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, funny, personality-first creator pitching brands; same voice as his Canva kit
+   IDEA: the media kit becomes a menu a brand orders from, then sends the order
+   PICTURE: full-bleed photos of Duncan + the tappable partnership menu with a live running total
+   COLOUR and TYPE: his kit's black / warm paper / signal orange; Anton headlines, Inter body
+   LAYOUT: full-width bands alternating black and paper, phone-first, sticky order bar */
+:root{color-scheme:light dark;--paper:light-dark(#f3f1ec,#151515);--card:light-dark(#ffffff,#1e1e1e);--ink:light-dark(#121212,#f2f0eb);--mute:light-dark(#6b6862,#a19d96);--line:light-dark(#dedad2,#2c2c2c);--or:#ff5a1f;--blk:#0e0e0e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.big{font-family:Anton,Impact,'Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,6vw,58px)}
+h3{font-size:22px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+.mute{color:var(--mute)}
+.dark{background:var(--blk);color:#f2f0eb;--mute:#9a968f;--line:#2a2a2a;--card:#181818}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--blk) 92%,transparent);backdrop-filter:blur(8px);color:#f2f0eb}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:0 max(5vw,18px);height:56px;overflow-x:auto;scrollbar-width:none}
+nav b{font-family:Anton,sans-serif;font-weight:400;font-size:20px;letter-spacing:.02em;flex:none;margin-right:auto}
+nav a{flex:none;text-decoration:none;font-size:14px;color:#cfcac2}
+nav a:hover{color:#fff}
+nav a.cta{background:var(--or);color:#fff;padding:8px 14px;border-radius:999px;font-weight:600}
+/* hero */
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;background:#111 url(img/hero.webp) center 22%/cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 20%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.88))}
+.hero .wrap{position:relative;z-index:1;width:100%;padding:0 max(5vw,18px) clamp(36px,6vw,72px)}
+.hero h1{font-size:clamp(76px,17vw,200px);line-height:.9}
+.roles{display:flex;gap:10px 22px;flex-wrap:wrap;margin-bottom:14px}
+.roles span{font-weight:700;letter-spacing:.24em;font-size:13px;color:var(--or)}
+.hero p{font-size:clamp(17px,2vw,21px);margin:14px 0 26px;color:#e8e4dd}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.or{background:var(--or);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn.line{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:focus-visible,.item:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+/* about */
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:36px}
+.split p{font-size:18px;margin:0;max-width:52ch}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tile img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:6px;background:var(--line)}
+.tile h3{margin:14px 0 4px}
+.tile p{margin:0;font-size:15px;color:var(--mute)}
+/* audience */
+.aud{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px 64px}
+.huge{font-size:clamp(84px,14vw,168px);line-height:.88}
+.views{margin:14px 0 22px}
+.aud .lead{font-size:clamp(19px,2.2vw,24px);max-width:24ch;margin:0 0 34px}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border-top:1px solid var(--line);padding-top:22px}
+.mini .big{font-size:clamp(30px,4vw,42px)}
+.mini small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:4px}
+.bars{display:grid;gap:32px}
+.bh{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.bh .big{font-size:clamp(46px,6vw,64px);color:var(--or)}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.6em;gap:12px;align-items:center;font-size:14px;padding:4px 0}
+.row i{display:block;height:8px;background:#2a2a2a;border-radius:4px;overflow:hidden}
+.row i b{display:block;height:100%;width:0;background:var(--or);border-radius:4px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.row span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:#cfcac2}
+/* content pillars */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
+.rail>*{scroll-snap-align:start}
+.reel{text-decoration:none;display:block}
+.reel .ph{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:#222}
+.reel img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.reel:hover img{transform:scale(1.04)}
+.reel .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff}
+.reel .cap small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.reel .cap .big{font-size:28px}
+.reel .cap .big.or{color:var(--or)}
+.reel h3{margin:14px 0 4px}
+.reel p{margin:0 0 8px;font-size:15px;color:var(--mute)}
+.reel u{text-decoration:none;font-weight:600;font-size:14px;color:var(--or)}
+/* brands */
+.brands{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);min-height:560px}
+.brands .ph{background:#222 url(img/uniqlo.webp) center 35%/cover;position:sticky;top:56px;height:calc(100vh - 56px);max-height:900px;align-self:start}
+.logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0 34px}
+.logos div{background:var(--card);border:1px solid var(--line);border-radius:6px;min-height:72px;display:grid;place-items:center;text-align:center;font-weight:700;letter-spacing:.16em;font-size:14px;padding:8px}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.show{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 12px 14px}
+.show.wide{grid-column:1/-1}
+.lg{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-bottom:12px}
+.lg figure{margin:0;aspect-ratio:16/9;border-radius:6px;display:grid;place-items:center;padding:10%;border:1px solid rgba(0,0,0,.06)}
+.show.wide .lg figure{aspect-ratio:16/9}
+.lg figure{position:relative;overflow:hidden}.lg img{position:absolute;inset:12%;width:76%;height:76%;object-fit:contain;display:block}
+.show b{display:block;font-size:16px;padding:0 4px}
+.show span{display:block;font-size:14px;color:var(--mute);padding:0 4px}
+/* menu */
+.menuhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.menuhead p{margin:0;max-width:46ch}
+.menu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.grp .lbl{margin-bottom:10px;display:flex;justify-content:space-between}
+.grp .lbl em{font-style:normal;color:var(--mute)}
+.item{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;min-height:56px;padding:10px 6px;background:none;border:0;border-top:1px solid var(--line);color:var(--ink);font:inherit;text-align:left;cursor:pointer;border-radius:4px}
+.item:first-of-type{border-top:0}
+.item:hover{background:color-mix(in srgb,var(--or) 6%,transparent)}
+.chk{width:24px;height:24px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;transition:.2s}
+.item[aria-pressed=true] .chk{background:var(--or);border-color:var(--or)}
+.item[aria-pressed=true] .chk::after{content:"";width:8px;height:13px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-2px) rotate(45deg)}
+.item b{display:block;font-weight:600}
+.item small{color:var(--mute);font-size:13px}
+.item .pr{font-family:Anton,sans-serif;font-size:24px;white-space:nowrap}
+.hrs{display:none;align-items:center;gap:8px;padding:0 6px 10px 46px;font-size:14px}
+.hrs.on{display:flex}
+.hrs button{width:44px;height:36px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:18px;cursor:pointer}
+.fine{font-size:13px;color:var(--mute);margin:18px 0 0;max-width:90ch}
+.tray{position:sticky;bottom:12px;z-index:15;margin-top:22px;background:var(--blk);color:#fff;border-radius:14px;padding:12px 12px 12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;box-shadow:0 10px 30px rgba(0,0,0,.25);transform:translateY(20px);opacity:0;pointer-events:none;transition:.3s}
+.tray.on{transform:none;opacity:1;pointer-events:auto}
+.tray .sum{margin-right:auto;font-size:14px;color:#cfcac2}
+.tray .sum b{font-family:Anton,sans-serif;font-weight:400;font-size:26px;color:#fff;margin-left:6px}
+/* enquiry */
+.enq{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px 64px}
+.enq aside p{font-size:18px;max-width:38ch}
+.contacts{display:grid;gap:14px;margin-top:28px}
+.contacts a{text-decoration:none}
+.contacts small{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);font-weight:600}
+form{display:grid;gap:16px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+textarea{min-height:110px;resize:vertical}
+.picked{background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:12px 14px;font-size:14px}
+.picked ul{margin:6px 0 0;padding-left:18px}
+.err{color:#e5484d;font-size:14px;min-height:1em;margin:0}
+.done{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+.done.on{display:block}
+.done pre{white-space:pre-wrap;font:14px/1.5 Inter,sans-serif;background:var(--paper);border-radius:8px;padding:14px;max-height:260px;overflow:auto}
+/* enquiry sheet: opens over the page so it always works, wherever the page is shown */
+.sheethead{display:none}
+#box.modal{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:min(640px,100%);max-height:92vh;overflow:auto;z-index:60;background:var(--blk);color:#f2f0eb;--mute:#9a968f;--line:#2a2a2a;--card:#181818;--ink:#f2f0eb;--paper:#0e0e0e;padding:18px 20px 24px;border-radius:16px 16px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.4)}
+#box.modal .sheethead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid #444;background:none;color:#fff;font-size:24px;cursor:pointer}
+#scrim{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:55}
+#scrim.on{display:block}
+.mini-btn{font:600 13px Inter,sans-serif;padding:6px 10px;margin-left:4px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;cursor:pointer}
+/* footer */
+.end{position:relative;color:#fff;background:#111 url(img/sled.webp) center/cover;min-height:520px;display:flex;align-items:flex-end}
+.end::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.35))}
+.end .wrap{position:relative;z-index:1;width:100%}
+.end h2{font-size:clamp(56px,10vw,120px)}
+.end .contacts{grid-template-columns:repeat(3,max-content);gap:14px 40px}
+@media(max-width:860px){.split,.aud,.brands,.menu,.enq{grid-template-columns:minmax(0,1fr)}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.brands .ph{position:static;height:auto;min-height:440px}}
+@media(max-width:600px){.logos{grid-template-columns:repeat(2,minmax(0,1fr))}.show:not(.wide){grid-column:1/-1}.show:not(.wide) .lg figure{aspect-ratio:5/2}.two{grid-template-columns:minmax(0,1fr)}.end .contacts{grid-template-columns:minmax(0,1fr)}nav a:not(.cta){display:none}.mini{gap:10px}.rail{grid-auto-columns:78%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.row i b,.tray,.reel img{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>DUNCAN LAI</b><a href="#about">About</a><a href="#audience">Audience</a><a href="#content">Content</a><a href="#brands">Brands</a><a href="#rates">Rates</a><a class="cta" href="#enquire" data-open>Work with me</a></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="roles"><span>CREATOR</span><span>HOST</span><span>PERSONALITY</span></div>
+  <h1>Duncan<br>Lai</h1>
+  <p>Food · Finance · Fitness · Everyday life — Singapore brand partnerships 2026</p>
+  <div class="btns"><a class="btn or" href="#rates">Build a package</a><a class="btn ghost" href="#audience">See the numbers</a></div>
+</div></header>
+
+<section class="band" id="about"><div class="wrap">
+  <div class="split">
+    <div><div class="lbl">Who is Duncan</div><h2 style="margin-top:10px">Not one niche.<br>One personality.</h2></div>
+    <p>Singapore-based creator making personality-led content across food, finance, fitness and everyday life. Storytelling and humour tie it together — so brand content feels organic, not like an ad.</p>
+  </div>
+  <div class="grid4" id="roles"></div>
+</div></section>
+
+<section class="band dark" id="audience"><div class="wrap aud">
+  <div>
+    <div class="lbl">The audience</div>
+    <div class="huge big" style="margin-top:14px">~<span data-count="15">0</span> million</div>
+    <div class="lbl views">Views in the last 90 days (Aug–Oct)</div>
+    <p class="lead">A highly concentrated Singapore audience — with reach far beyond the follower count.</p>
+    <div class="mini">
+      <div><div class="big">~<span data-count="6000">0</span></div><small>Instagram followers</small></div>
+      <div><div class="big">56 : 44</div><small>Male : female</small></div>
+      <div><div class="big"><span data-count="1900">0</span>+</div><small>TikTok followers</small></div>
+    </div>
+  </div>
+  <div class="bars">
+    <div><div class="bh"><span class="big">82%</span><span class="lbl" style="color:#cfcac2">Singapore audience</span></div><div id="geo"></div></div>
+    <div><div class="bh"><span class="big">77.3%</span><span class="lbl" style="color:#cfcac2">Aged 25–44</span></div><div id="age"></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="content"><div class="wrap">
+  <div class="menuhead"><div><div class="lbl">Content pillars</div><h2 style="margin-top:10px">Content people actually watch.</h2></div><p class="mute">Different topics. Same personality. Tap any card to watch it.</p></div>
+  <div class="rail" id="reels"></div>
+</div></section>
+
+<section class="brands" id="brands">
+  <div class="ph" role="img" aria-label="Duncan at Uniqlo LifeWear Week 2026"></div>
+  <div class="band"><div class="wrap" style="max-width:780px;margin:0">
+    <div class="lbl">Experience</div>
+    <h2 style="margin-top:10px">Selected brands &amp; appearances.</h2>
+    <div class="logos" id="logos"></div>
+    <div class="lbl" style="margin-bottom:8px;color:var(--mute)">On camera &amp; on stage</div>
+    <div class="apps" id="apps"></div>
+  </div></div>
+</section>
+
+<section class="band" id="rates" style="background:var(--paper);border-top:1px solid var(--line)"><div class="wrap">
+  <div class="menuhead"><div><div class="lbl">Rate card</div><h2 style="margin-top:10px">Partnership menu.</h2></div><p class="mute">Tap what you're interested in to build a package — then send it over in one go. All rates in SGD, starting rates.</p></div>
+  <div class="menu" id="menu"></div>
+  <p class="fine">Rates are starting rates and may vary according to campaign scope, production requirements, usage rights, exclusivity and deliverables. Paid media usage, extended licensing, raw footage and category exclusivity are quoted separately.</p>
+  <div class="tray" id="tray" aria-live="polite"><div class="sum" id="sum"></div><button class="btn line" style="color:#fff;border-color:#555" id="clear" type="button">Clear</button><button class="btn or" type="button" data-open>Enquire →</button></div>
+</div></section>
+
+<section class="band dark" id="enquire"><div class="wrap enq">
+  <aside>
+    <div class="lbl">Ways to work together</div>
+    <h2 style="margin:10px 0 18px">Let's make something people want to watch.</h2>
+    <p class="mute">Social content, UGC, hosting and media, or a longer campaign. Tell me a bit about the brief and I'll come back with ideas and a proposal.</p>
+    <div class="contacts">
+      <a href="#" data-copyemail><small>Email · tap to copy</small>duncanthomaslai@gmail.com</a>
+      <a href="https://www.instagram.com/nacnud100/"><small>Instagram</small>@nacnud100</a>
+      <a href="https://www.tiktok.com/@thatboulderingguy"><small>TikTok</small>@thatboulderingguy</a>
+    </div>
+  </aside>
+  <div id="box">
+    <div class="sheethead"><h3>Send an enquiry</h3><button type="button" class="x" id="closebox" aria-label="Close">×</button></div>
+    <form id="f" novalidate>
+      <div class="two"><label>Your name<input id="nm" autocomplete="name" required></label><label>Brand / company<input id="br" autocomplete="organization" required></label></div>
+      <div class="two"><label>Email<input id="em" type="email" autocomplete="email" required></label>
+        <label>Timeline<select id="tl"><option>Flexible</option><option>Within 2 weeks</option><option>Within a month</option><option>1–3 months out</option></select></label></div>
+      <label>Budget range<select id="bg"><option>Not sure yet</option><option>Under S$1,000</option><option>S$1,000 – S$3,000</option><option>S$3,000 – S$6,000</option><option>S$6,000+</option></select></label>
+      <div class="picked" id="picked"></div>
+      <label>The brief<textarea id="ms" placeholder="Product, campaign goal, key dates, anything else useful"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn or" type="submit">Prepare my enquiry</button>
+    </form>
+    <div class="done" id="done">
+      <h3 style="margin-bottom:6px">Almost there — send it to Duncan</h3>
+      <p class="mute" style="margin:0 0 12px">Pick how you'd like to send it. Your message is ready below.</p>
+      <pre id="out"></pre>
+      <div class="btns"><a class="btn or" id="mailapp" href="#">Send by email</a><a class="btn line" id="mail" href="#" target="_blank" rel="noopener">Send via Gmail</a><button class="btn line" id="copy" type="button">Copy message</button><a class="btn line" href="https://ig.me/m/nacnud100" target="_blank" rel="noopener">DM on Instagram</a></div>
+      <p class="mute" style="font-size:14px;margin:12px 0 0">Not on Gmail? Tap Copy message, then paste it into any email to <b>duncanthomaslai@gmail.com</b> <button type="button" class="mini-btn" data-copyemail>Copy address</button> or into an Instagram DM. <a href="#" id="edit">Edit enquiry</a></p>
+    </div>
+  </div>
+</div></section>
+<div id="scrim"></div>
+
+<footer class="end band"><div class="wrap">
+  <h2>Let's make<br>something good.</h2>
+  <p style="font-size:18px;margin:14px 0 30px;color:#e8e4dd">For partnerships, campaigns, hosting and collaborations.</p>
+  <div class="contacts"><a href="https://www.instagram.com/nacnud100/"><small>Instagram</small>@nacnud100</a><a href="https://www.tiktok.com/@thatboulderingguy"><small>TikTok</small>@thatboulderingguy</a><a href="#" data-copyemail><small>Email · tap to copy</small>duncanthomaslai@gmail.com</a></div>
+</div></footer>
+
+<script>
+{
+/* ======= EDIT HERE: rates and content ======= */
+const ROLES=[['creator','Creator','Short-form storytelling and social content'],['host','Host','Podcast and live-event hosting experience'],['finance','Finance','Professional financial-services background'],['fitness','Fitness & lifestyle','Fitness, food, experiences and everyday Singapore life']];
+const GEO=[['Singapore',72.5],['United States',5.6],['Indonesia',3.2],['Malaysia',2.4],['Australia',0.9]];
+const AGE=[['18–24',12.4],['25–34',55.6],['35–44',20.7],['45–54',6.7]];
+const REELS=[
+ ['dumpling','$4 dumpling video','373K+ views','Food & finds','Affordable eats, food discoveries and experiences.','https://www.instagram.com/reel/DbaF1_ip6-y/','Watch reel'],
+ ['bali','Tracking my Bali trip','22K+ views','Money & adulting','Personal finance and adult decisions made relatable.','https://www.instagram.com/reel/DX3lc7Uu0TA/','Watch reel'],
+ ['hyrox','HYROX race video','23.8M+ views','Fitness & lifestyle','Training, HYROX, health, experiences and everyday lifestyle.','https://www.instagram.com/reel/DWqg-Cijr3U/','Watch reel'],
+ ['birthday','Birthday spending','17.8M+ views','Life with Duncan','Stories, observations, humour, personal growth and everyday Singapore life.','https://www.instagram.com/p/Dej8lgZCa0P/','Watch carousel']];
+const LOGOS=['Uniqlo','New Balance','Adidas','OPPO'];
+/* logo: [file, tile colour, name] — files live in img/l-<file>.webp */
+const APPS=[
+ {t:'DollarsAndSense podcast',d:'Podcast guest · podcast hosting',l:[['ds','#ffffff','DollarsAndSense']]},
+ {t:'Corporate event emcee',d:'Ascendance Wealth Management · up to 350 attendees',l:[['awm','#ffffff','Ascendance Wealth Management']]},
+ {t:'Singapore dating show',d:"Appearance on “Maybe It's You”, by The Daily Catch Up",l:[['miy','#ece8ff',"Maybe It's You"],['tdk','#ffbe3c','The Daily Catch Up']],w:1},
+ {t:'Brand modelling',d:'313@somerset · ION Orchard · Atico',l:[['s313','#962486','313@somerset'],['ion','#ffffff','ION Orchard'],['atico','#ffffff','Atico']],w:1},
+ {t:'Food & restaurant collabs',d:'Genki Sushi · Alice Boulangerie & Restaurant · Chimichanga',l:[['genki','#ffffff','Genki Sushi'],['alice','#ab6146','Alice Boulangerie & Restaurant'],['chimi','#ec1d63','Chimichanga']],w:1}];
+const MENU=[
+ {g:'Social content',col:0,items:[['story','Instagram Story','',200],['storyset','Instagram Story Set','Up to 3 frames',350],['static','Instagram Static Post','',500],['carousel','Instagram Carousel','',650],['reel','Instagram Reel','',1200],['reeltt','Reel + TikTok','',1400],['reelttst','Reel + TikTok + Stories','',1600]]},
+ {g:'Content creation',col:1,items:[['ugc','UGC Video','Brand-owned content',700]]},
+ {g:'Hosting & media',col:1,items:[['appear','Event Appearance','',500],['mc','Event MC / Hosting','',1500],['pod','Podcast Hosting','Per hour',200,'hr']]},
+ {g:'Campaigns',col:1,items:[['camp','Multi-post / ambassador','Long-term partnerships',null]]}];
+/* ============================================ */
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>'S$'+n.toLocaleString('en-SG');
+$('#roles').innerHTML=ROLES.map(([i,t,d])=>`<div class="tile"><img src="img/${i}.webp" alt="${t}" loading="lazy"><h3>${t}</h3><p>${d}</p></div>`).join('');
+const bars=a=>a.map(([k,v])=>`<div class="row"><span>${k}</span><i><b data-w="${v/a.reduce((m,r)=>Math.max(m,r[1]),0)*100}"></b></i><span>${v}%</span></div>`).join('');
+$('#geo').innerHTML=bars(GEO);$('#age').innerHTML=bars(AGE);
+$('#reels').innerHTML=REELS.map(([i,t,v,h,d,u,w])=>`<a class="reel" href="${u}" target="_blank" rel="noopener"><div class="ph"><img src="img/${i}.webp" alt="${t}" loading="lazy"><div class="cap"><small>${t}</small><div class="big${parseFloat(v)>5&&v.includes('M')?' or':''}">${v}</div></div></div><h3>${h}</h3><p>${d}</p><u>${w} →</u></a>`).join('');
+$('#logos').innerHTML=LOGOS.map(l=>`<div>${l.toUpperCase()}</div>`).join('');
+$('#apps').innerHTML=APPS.map(a=>`<div class="show${a.w?' wide':''}"><div class="lg" style="--n:${a.l.length}">${a.l.map(([f,c,n])=>`<figure style="background:${c}"><img src="img/l-${f}.webp" alt="${n}" loading="lazy"></figure>`).join('')}</div><b>${a.t}</b><span>${a.d}</span></div>`).join('');
+const cols=['',''];
+for(const g of MENU){cols[g.col]+=`<div class="grp" style="margin-bottom:18px"><div class="lbl">${g.g}<em>From</em></div>`+g.items.map(([id,n,s,p,u])=>`<button type="button" class="item" data-id="${id}" aria-pressed="false"><span class="chk"></span><span><b>${n}</b>${s?`<small>${s}</small>`:''}</span><span class="pr">${p==null?'Custom':fmt(p)+(u?'/'+u:'')}</span></button>`+(u?`<div class="hrs" id="hrs-${id}">Hours <button type="button" data-h="-1" aria-label="Fewer hours">−</button><b id="h-${id}">2</b><button type="button" data-h="1" aria-label="More hours">+</button></div>`:'')).join('')+`</div>`}
+$('#menu').innerHTML=cols.map(c=>`<div>${c}</div>`).join('');
+const ALL={};MENU.forEach(g=>g.items.forEach(([id,n,s,p,u])=>ALL[id]={n,p,u}));
+const sel=new Set();let hrs=2;
+try{JSON.parse(localStorage.getItem('dl-pick')||'[]').forEach(i=>ALL[i]&&sel.add(i))}catch(e){}
+const lines=()=>[...sel].map(id=>{const x=ALL[id];return x.p==null?`${x.n} (custom proposal)`:x.u?`${x.n} × ${hrs} hrs (from ${fmt(x.p*hrs)})`:`${x.n} (from ${fmt(x.p)})`});
+const total=()=>[...sel].reduce((t,id)=>t+(ALL[id].p||0)*(ALL[id].u?hrs:1),0);
+function sync(){
+  document.querySelectorAll('.item').forEach(b=>b.setAttribute('aria-pressed',sel.has(b.dataset.id)));
+  document.querySelectorAll('.hrs').forEach(h=>h.classList.toggle('on',sel.has(h.id.slice(4))));
+  document.querySelectorAll('[id^="h-"]').forEach(b=>b.textContent=hrs);
+  const n=sel.size,t=total(),cust=[...sel].some(i=>ALL[i].p==null);
+  $('#tray').classList.toggle('on',n>0);
+  $('#sum').innerHTML=`${n} item${n>1?'s':''} · starting from<b>${fmt(t)}</b>${cust?' + custom':''}`;
+  $('#picked').innerHTML=n?`<b>Your package</b> · from ${fmt(t)}${cust?' + custom':''}<ul>${lines().map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:`<span class="mute">No package picked yet — <a href="#rates">choose from the menu</a>, or just describe the brief below.</span>`;
+  try{localStorage.setItem('dl-pick',JSON.stringify([...sel]))}catch(e){}
+}
+$('#menu').addEventListener('click',e=>{
+  const h=e.target.closest('[data-h]');if(h){hrs=Math.max(1,Math.min(12,hrs+ +h.dataset.h));return sync()}
+  const b=e.target.closest('.item');if(!b)return;const id=b.dataset.id;sel.has(id)?sel.delete(id):sel.add(id);sync()});
+$('#clear').addEventListener('click',()=>{sel.clear();sync()});
+let msg='';
+$('#f').addEventListener('submit',e=>{
+  e.preventDefault();const v=id=>$('#'+id).value.trim();
+  if(!v('nm')||!v('br'))return $('#err').textContent='Please add your name and brand.';
+  if(!/^\S+@\S+\.\S+$/.test(v('em')))return $('#err').textContent='Please add a valid email so Duncan can reply.';
+  $('#err').textContent='';
+  msg=`Hi Duncan,\n\nI'm ${v('nm')} from ${v('br')}. We'd love to explore a partnership.\n\n`+(sel.size?`Interested in:\n${lines().map(l=>'• '+l).join('\n')}\nEstimated starting total: ${fmt(total())}\n\n`:'')+`Timeline: ${v('tl')}\nBudget: ${v('bg')}\n`+(v('ms')?`\nBrief:\n${v('ms')}\n`:'')+`\nReply to: ${v('em')}`;
+  $('#out').textContent=msg;
+  $('#mailapp').href='mailto:duncanthomaslai@gmail.com?subject='+encodeURIComponent(`Partnership enquiry — ${v('br')}`)+'&body='+encodeURIComponent(msg);
+  $('#mail').href='https://mail.google.com/mail/?view=cm&fs=1&to=duncanthomaslai@gmail.com&su='+encodeURIComponent(`Partnership enquiry — ${v('br')}`)+'&body='+encodeURIComponent(msg);
+  try{navigator.clipboard.writeText(msg).then(()=>{$('#copy').textContent='Copied ✓'},()=>{})}catch(e){}
+  $('#f').style.display='none';$('#done').classList.add('on');(box.classList.contains('modal')?box.scrollTo(0,0):$('#done').scrollIntoView({block:'center'}))});
+$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(msg);$('#copy').textContent='Copied ✓'}catch(e){$('#copy').textContent='Select the text above to copy'}});
+document.querySelectorAll('[data-copyemail]').forEach(b=>b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();const old=b.innerHTML;try{await navigator.clipboard.writeText('duncanthomaslai@gmail.com');b.innerHTML=b.tagName==='BUTTON'?'Copied ✓':'<small>Email · copied ✓</small>duncanthomaslai@gmail.com'}catch(err){}setTimeout(()=>b.innerHTML=old,2000)}));
+$('#edit').addEventListener('click',e=>{e.preventDefault();$('#done').classList.remove('on');$('#f').style.display='';$('#copy').textContent='Copy message'});
+const box=$('#box'),scrim=$('#scrim');
+const openBox=()=>{box.classList.add('modal');scrim.classList.add('on');document.body.style.overflow='hidden';sync();setTimeout(()=>{try{$('#nm').focus({preventScroll:true})}catch(e){}},50)};
+const closeBox=()=>{box.classList.remove('modal');scrim.classList.remove('on');document.body.style.overflow=''};
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();openBox()}));
+$('#closebox').addEventListener('click',closeBox);scrim.addEventListener('click',closeBox);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBox()});
+sync();
+/* in-page links scroll without changing the address, so the page always opens at the top */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.id==='mail'||a.id==='mailapp'||a.id==='edit')return;const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();closeBox();t.scrollIntoView({behavior:still?'auto':'smooth'})});
+if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+window.scrollTo(0,0);
+/* motion: count up + bars on scroll */
+const run=el=>{const to=+el.dataset.count;if(still){el.textContent=to.toLocaleString('en-SG');return}const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1400),e=1-(1-k)**3;el.textContent=Math.round(to*e).toLocaleString('en-SG');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(en=>{const el=en.target;if(en.isIntersecting){if(el.dataset.count)run(el);else el.style.width=el.dataset.w+'%'}else if(!still){if(el.dataset.count)el.textContent='0';else el.style.width='0'}}),{threshold:.6});
+document.querySelectorAll('[data-count],.row i b').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
