@@ -47,7 +47,8 @@ nav a.cta{background:var(--or);color:#fff;padding:8px 14px;border-radius:999px;f
 .hero h1{font-size:clamp(76px,17vw,200px);line-height:.9}
 .roles{display:flex;gap:10px 22px;flex-wrap:wrap;margin-bottom:14px}
 .roles span{font-weight:700;letter-spacing:.24em;font-size:13px;color:var(--or)}
-.hero p{font-size:clamp(17px,2vw,21px);margin:14px 0 26px;color:#e8e4dd}
+.hero .tag{font-size:clamp(20px,2.6vw,28px);font-weight:600;line-height:1.3;margin:16px 0 8px;color:#fff;max-width:30ch;text-wrap:balance}
+.hero .sub{font-size:clamp(15px,1.6vw,18px);margin:0 0 26px;color:#d9d4cc;max-width:52ch}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
 .btn.or{background:var(--or);color:#fff}
@@ -70,7 +71,8 @@ nav a.cta{background:var(--or);color:#fff;padding:8px 14px;border-radius:999px;f
 .mini .big{font-size:clamp(30px,4vw,42px)}
 .mini small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:4px}
 .bars{display:grid;gap:32px}
-.bh{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.bh{display:flex;align-items:baseline;gap:14px;margin-bottom:4px}
+.so{margin:0 0 14px;font-size:16px;color:#f2f0eb}
 .bh .big{font-size:clamp(46px,6vw,64px);color:var(--or)}
 .row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.6em;gap:12px;align-items:center;font-size:14px;padding:4px 0}
 .row i{display:block;height:8px;background:#2a2a2a;border-radius:4px;overflow:hidden}
@@ -154,6 +156,9 @@ textarea{min-height:110px;resize:vertical}
 #scrim.on{display:block}
 .mini-btn{font:600 13px Inter,sans-serif;padding:6px 10px;margin-left:4px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;cursor:pointer}
 input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
+.fit{margin:-8px 0 24px;padding:14px 18px;border-left:3px solid var(--or);background:var(--card);border-radius:0 8px 8px 0;font-size:16px;max-width:900px}
+.socials{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:14px}
+.socials a{color:inherit;opacity:.8}
 /* footer */
 .end{position:relative;color:#fff;background:#111 url(img/sled.webp) center/cover;min-height:520px;display:flex;align-items:flex-end}
 .end::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.35))}
@@ -171,14 +176,15 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 <header class="hero"><div class="wrap">
   <div class="roles"><span>CREATOR</span><span>HOST</span><span>PERSONALITY</span></div>
   <h1>Duncan<br>Lai</h1>
-  <p>Food · Finance · Fitness · Everyday life — Singapore brand partnerships 2026</p>
-  <div class="btns"><a class="btn or" href="#rates">Build a package</a><a class="btn ghost" href="#audience">See the numbers</a></div>
+  <p class="tag">The ang moh FA who never sits still — sport, food, and spending smart in Singapore.</p>
+  <p class="sub">Paces with a Singapore run club, lifts, plays football and pickleball — and makes money talk relatable for 25–34s.</p>
+  <div class="btns"><a class="btn or" href="#rates">Rates</a><a class="btn ghost" href="#audience">Audience</a></div>
 </div></header>
 
 <section class="band" id="about"><div class="wrap">
   <div class="split">
     <div><div class="lbl">Who is Duncan</div><h2 style="margin-top:10px">Not one niche.<br>One personality.</h2></div>
-    <p>Singapore-based creator making personality-led content across food, finance, fitness and everyday life. Storytelling and humour tie it together — so brand content feels organic, not like an ad.</p>
+    <p>Trained as a chef, moved into startup marketing, now a financial advisor who creates content about everything in between — food, sport, money and everyday Singapore life. Storytelling and humour tie it together, so brand content feels organic, not like an ad.</p>
   </div>
   <div class="grid4" id="roles"></div>
 </div></section>
@@ -187,7 +193,7 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
   <div>
     <div class="lbl">The audience</div>
     <div class="huge big" style="margin-top:14px">~<span data-count="20">0</span> million</div>
-    <div class="lbl views">Views across my content</div>
+    <div class="lbl views">Views across my content (3-month period)</div>
     <p class="lead">A highly concentrated Singapore audience — with reach far beyond the follower count.</p>
     <div class="mini">
       <div><div class="big"><span data-count="6150">0</span>+</div><small>Instagram followers</small></div>
@@ -196,8 +202,8 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
     </div>
   </div>
   <div class="bars">
-    <div><div class="bh"><span class="big">82%</span><span class="lbl" style="color:#cfcac2">Singapore audience</span></div><div id="geo"></div></div>
-    <div><div class="bh"><span class="big">77.3%</span><span class="lbl" style="color:#cfcac2">Aged 25–44</span></div><div id="age"></div></div>
+    <div><div class="bh"><span class="big">82%</span><span class="lbl" style="color:#cfcac2">Singapore audience</span></div><p class="so">Local reach for local brands.</p><div id="geo"></div></div>
+    <div><div class="bh"><span class="big">77.3%</span><span class="lbl" style="color:#cfcac2">Aged 25–44</span></div><p class="so">Young working adults with spending power.</p><div id="age"></div></div>
   </div>
 </div></section>
 
@@ -219,6 +225,7 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 
 <section class="band" id="rates" style="background:var(--paper);border-top:1px solid var(--line)"><div class="wrap">
   <div class="menuhead"><div><div class="lbl">Rate card</div><h2 style="margin-top:10px">Partnership menu.</h2></div><p class="mute">Tap what you're interested in to build a package — then send it over in one go. All rates in SGD, starting rates.</p></div>
+  <p class="fit"><b>Open to</b> lifestyle, sport &amp; fitness, F&amp;B, tech and travel partnerships. Financial brands welcome for awareness content — no product recommendations or sales pitches.</p>
   <div class="menu" id="menu"></div>
   <p class="fine">Rates are starting rates and may vary according to campaign scope, production requirements, usage rights, exclusivity and deliverables. Paid media usage, extended licensing, raw footage and category exclusivity are quoted separately.</p>
   <div class="tray" id="tray" aria-live="polite"><div class="sum" id="sum"></div><button class="btn line" style="color:#fff;border-color:#555" id="clear" type="button">Clear</button><button class="btn or" type="button" data-open>Enquire →</button></div>
@@ -231,9 +238,8 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
     <p class="mute">Social content, UGC, hosting and media, or a longer campaign. Tell me a bit about the brief and I'll come back with ideas and a proposal.</p>
     <div class="contacts">
       <a href="#" data-copyemail><small>Email · tap to copy</small>duncanthomaslai@gmail.com</a>
-      <a href="https://www.instagram.com/nacnud100/"><small>Instagram</small>@nacnud100</a>
-      <a href="https://www.tiktok.com/@thatboulderingguy"><small>TikTok</small>@thatboulderingguy</a>
     </div>
+    <div class="socials"><a href="https://www.instagram.com/nacnud100/">Instagram @nacnud100</a><a href="https://www.tiktok.com/@thatboulderingguy">TikTok @thatboulderingguy</a></div>
   </aside>
   <div id="box">
     <div class="sheethead"><h3>Send an enquiry</h3><button type="button" class="x" id="closebox" aria-label="Close">×</button></div>
@@ -251,8 +257,8 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
       <h3 style="margin-bottom:6px">Almost there — send it to Duncan</h3>
       <p class="mute" style="margin:0 0 12px">Pick how you'd like to send it. Your message is ready below.</p>
       <pre id="out"></pre>
-      <div class="btns"><a class="btn or" id="mailapp" href="#">Send by email</a><a class="btn line" id="mail" href="#" target="_blank" rel="noopener">Send via Gmail</a><button class="btn line" id="copy" type="button">Copy message</button><a class="btn line" href="https://ig.me/m/nacnud100" target="_blank" rel="noopener">DM on Instagram</a></div>
-      <p class="mute" style="font-size:14px;margin:12px 0 0">Not on Gmail? Tap Copy message, then paste it into any email to <b>duncanthomaslai@gmail.com</b> <button type="button" class="mini-btn" data-copyemail>Copy address</button> or into an Instagram DM. <a href="#" id="edit">Edit enquiry</a></p>
+      <div class="btns"><a class="btn or" id="mailapp" href="#">Send by email</a><a class="btn line" id="mail" href="#" target="_blank" rel="noopener">Send via Gmail</a><button class="btn line" id="copy" type="button">Copy message</button></div>
+      <p class="mute" style="font-size:14px;margin:12px 0 0">Not on Gmail? Tap Copy message, then paste it into any email to <b>duncanthomaslai@gmail.com</b> <button type="button" class="mini-btn" data-copyemail>Copy address</button>. <a href="#" id="edit">Edit enquiry</a></p>
     </div>
   </div>
 </div></section>
@@ -260,8 +266,9 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 
 <footer class="end band"><div class="wrap">
   <h2>Let's make<br>something good.</h2>
-  <p style="font-size:18px;margin:14px 0 30px;color:#e8e4dd">For partnerships, campaigns, hosting and collaborations.</p>
-  <div class="contacts"><a href="https://www.instagram.com/nacnud100/"><small>Instagram</small>@nacnud100</a><a href="https://www.tiktok.com/@thatboulderingguy"><small>TikTok</small>@thatboulderingguy</a><a href="#" data-copyemail><small>Email · tap to copy</small>duncanthomaslai@gmail.com</a></div>
+  <p style="font-size:18px;margin:14px 0 26px;color:#e8e4dd">For partnerships, campaigns, hosting and collaborations.</p>
+  <button class="btn or" type="button" data-open>Email me</button>
+  <div class="socials"><a href="https://www.instagram.com/nacnud100/">Instagram @nacnud100</a><a href="https://www.tiktok.com/@thatboulderingguy">TikTok @thatboulderingguy</a></div>
 </div></footer>
 
 <script>
