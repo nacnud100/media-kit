@@ -19,7 +19,7 @@ export default {
     viewsPeriod: '3-month period',     // what that number covers
 
     instagramFollowers: 6150,
-    tiktokFollowers: 1900,
+    tiktokFollowers: 1950,
     male: 56,
     female: 44,
 
@@ -135,7 +135,7 @@ export default {
   contact: {
     email: 'duncanthomaslai@gmail.com',
     instagram: ['@nacnud100', 'https://www.instagram.com/nacnud100/'],
-    tiktok: ['@thatboulderingguy', 'https://www.tiktok.com/@thatboulderingguy'],
+    tiktok: ['@duncanthomaslai', 'https://www.tiktok.com/@duncanthomaslai'],
   },
   // Paste a Web3Forms access key here to switch on one-tap sending.
   // Empty = the form prepares an email for the brand to send, as it does today.
