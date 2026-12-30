@@ -25,8 +25,8 @@ export default {
 
     // Big headline percentages. Type a number, or 'auto' to calculate it from the chart below.
     // TO CONFIRM: 82 doesn't match the chart (72.5), and 77.3 doesn't match it either (76.3).
-    singaporeHeadline: 82,
-    age25to44Headline: 77.3,
+    singaporeHeadline: 'auto',
+    age25to44Headline: 'auto',
 
     locations: [
       ['Singapore', 72.5],
